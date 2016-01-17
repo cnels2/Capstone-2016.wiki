@@ -1,1 +1,1 @@
-## Meeting Minutes per each meeting
+## Meeting Minutes per Each Group Meeting
