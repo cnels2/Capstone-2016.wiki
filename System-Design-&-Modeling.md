@@ -1,5 +1,5 @@
-## Hardware Descriptions
+### Hardware Descriptions
 
-## Software Descriptions
+### Software Descriptions
 
-## Level 0/1 Block Diagrams
+### Level 0/1 Block Diagrams
