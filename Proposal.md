@@ -1,7 +1,7 @@
 # Project Proposal
 
-## Starting Point
+### Starting Point
 
-## Goals
+### Goals
 
-## Requirements
+### Requirements
