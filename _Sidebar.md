@@ -2,4 +2,5 @@
 * [[Proposal]]
 * [[Project Schedule]]
 * [[System Design & Modeling]]
+* [[Bill of Materials]]
 * [[Meeting Minutes]]
