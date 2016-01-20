@@ -1,5 +1,5 @@
 * [[Home]]
-* [[Proposal]]
+* [[Project Proposal]]
 * [[Project Schedule]]
 * [[Project Design Specification]]
 * [[System Design & Modeling]]
