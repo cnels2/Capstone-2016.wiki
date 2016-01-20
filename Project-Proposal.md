@@ -1,5 +1,3 @@
-# Project Proposal
-
 ### Starting Point
 
 ### Goals
