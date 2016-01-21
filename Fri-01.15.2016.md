@@ -4,8 +4,8 @@
 **Attendees:** Miguel, Christina, Dmitriy, Aram  
 **Minutes Prepared By:** Miguel (210 Minutes)  
 
-### Agenda Items
-**1. Machine** - Demonstration of machine depositing metal and current errors 
+### Agenda Items  
+**1. Machine** - Demonstration of machine depositing metal and current errors  
 **2. Code**- Discussed improvement and things that are wrong  
 **3. Solution** - Coding debug and deconstruction  
 **4. Next Meeting** - Next meeting will be Wed, 1/16 with Dmitriy and Miguel  
