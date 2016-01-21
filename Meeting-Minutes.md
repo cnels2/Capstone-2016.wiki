@@ -1,4 +1,4 @@
-### Meeting Agenda
+### Meeting Schedule
 
 Monday/Wednesday @ 10:00 AM - Miguel, Dmitriy  
 Tuesday @ 4:30 PM - Miguel, Dmitriy, Christina  
