@@ -16,8 +16,8 @@ Responsible Person(s) - Miguel, Christina
 Notes - Responsible person must review  
 
 **2. Documentation**  
-⋅⋅*Responsible Person(s) - Miguel, Christina  
-⋅⋅*Notes - Responsible person must review
+  Responsible Person(s) - Miguel, Christina  
+  Notes - Responsible person must review
 
 
 ### Other Notes
