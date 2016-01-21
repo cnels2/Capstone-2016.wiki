@@ -11,7 +11,9 @@
 
 
 ### Action Items
-**1. Report**  * Responsible Person(s) - Miguel, Christina  
+**1. Report**
+
+    * Responsible Person(s) - Miguel, Christina  
 Notes - Responsible person must review  
 
 **2. Documentation**  
