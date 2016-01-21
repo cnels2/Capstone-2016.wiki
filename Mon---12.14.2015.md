@@ -6,7 +6,7 @@
 
 ### Agenda Items
 **1. 3D Print Machine** - Demonstration of the machine and functionality  
-**2. Code**- The current code of the machine was briefly explained  
+**2. Code** - The current code of the machine was briefly explained  
 **3. Opportunities** - The two opportunities that the machine need in order to be complete  
 
 
