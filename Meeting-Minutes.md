@@ -9,6 +9,5 @@ Friday @ 3:30 PM - Miguel, Dmitriy, Christina, Aram
 
 ### Meeting Minutes
 
-Mon | 12-14-2015  
-Fri | 01-15-2016
-
+[[Mon | 12.14.2015]]
+[[Fri | 01.15.2016]]
