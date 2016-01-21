@@ -30,4 +30,4 @@ Relay Module | 1 | NPN | Capstone 2015 Team | ~$20 | -
 Current Sensor Module | 1 | NPN | Capstone 2015 Team | ~$5 | -
 
 
-Total: ~$6,012
+**Total: ~6,012**
