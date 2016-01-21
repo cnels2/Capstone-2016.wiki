@@ -12,18 +12,16 @@
 
 ### Action Items
 **1. Code**  
-Responsible Person(s) - Miguel
-Notes - Begin deconstruction
+  * Responsible Person(s) - Miguel
+  * Notes - Begin deconstruction
 
 **2. GUI**  
-Responsible Person(s) - Christina  
-Notes - Begin research
+  * Responsible Person(s) - Christina  
+  * Notes - Begin research
 
 **3. Github**  
-Responsible Person(s) - Christina  
-Notes - Begin research and build website
-
-
+  * Responsible Person(s) - Christina  
+  * Notes - Begin research and build website
 
 ### Other Notes
 None
