@@ -19,7 +19,7 @@ Notes - Begin deconstruction
 Responsible Person(s) - Christina  
 Notes - Begin research
 
-**2. Github**  
+**3. Github**  
 Responsible Person(s) - Christina  
 Notes - Begin research and build website
 
