@@ -28,6 +28,7 @@ PWM Module | 1 | THC-AD | Mesa Electronics | $80 | To externally set CNC speed
 Controller PC | 1 | NPN | N/A | $80 | Computer used to control welder
 Relay Module | 1 | NPN | Capstone 2015 Team | ~$20 | -
 Current Sensor Module | 1 | NPN | Capstone 2015 Team | ~$5 | -
+Portable Handheld PC-Based USB Digital Storage Oscilloscope | 1 | DDS-120 | SainSmart | $66 | -
 
 
 **Total: ~$6,012**
