@@ -31,4 +31,4 @@ Current Sensor Module | 1 | NPN | Capstone 2015 Team | ~$5 | -
 Portable Handheld PC-Based USB Digital Storage Oscilloscope | 1 | DDS-120 | SainSmart | $66 | -
 
 
-**Total: ~$6,068**
+**Total: ~$6,238**
