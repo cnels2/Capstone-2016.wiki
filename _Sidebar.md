@@ -1,7 +1,6 @@
 * [[Home]]
 * [[Project Proposal]]
 * [[Project Schedule]]
-* [[Project Design Specification]]
 * [[System Design & Modeling]]
 * [[Bill of Materials]]
 * [[Meeting Minutes]]
