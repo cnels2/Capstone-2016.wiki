@@ -1,3 +1,3 @@
-[[WSR | Christina]]    
-[[WSR | Dmitriy]]  
-[[WSR | Miguel]]
+[[WSR - Christina]]    
+[[WSR - Dmitriy]]  
+[[WSR - Miguel]]
