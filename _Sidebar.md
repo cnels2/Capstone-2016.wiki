@@ -2,6 +2,7 @@
 * [[Project Proposal]]
 * [[Project Schedule]]
 * [[System Design & Modeling]]
+* [[Testing]]
 * [[Bill of Materials]]
 * [[Meeting Minutes]]
 * [[Weekly Status Reports]]
