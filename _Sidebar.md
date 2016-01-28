@@ -4,4 +4,5 @@
 * [[System Design & Modeling]]
 * [[Bill of Materials]]
 * [[Meeting Minutes]]
+* [[Weekly Status Reports]]
 * [[Files]]
