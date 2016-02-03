@@ -19,17 +19,3 @@ There is also no single unit graphical user interface. Multiple windows need to 
 ### Goals
 
 Several ideas were generated to optimize the 3D machine however these were not completed in the allotted time by the former team. One of the primary modifications that will be incorporated into the design will be the wire feed speed based on the spacing of the current spikes. The optimal spacing of time between two current peaks is roughly 25 milliseconds. If the spacing falls below this reference value, the speed of the wire feed will need to increase. Conversely, if the spacing exceeds this reference value, the speed of the wire feed will need to decrease back down to the optimal spacing range. A second modification will be to measure the height of the current spikes as well as the temperature of the external area of the metal being deposited. Based on the temperature of the surrounding area, the current should adjust into an appropriate range. Finally, a graphical user interface (GUI) will be implemented in order to reduce and simplify the number of controls the user must perform and to decrease the amount of users in order to operate the machine. A real time depiction of the data from the current and temperature sensors as well as the current wire speed will be integrated into the design. If time permits, the team would like to automate the torch routine to heat the base plate. Currently, if the baseplate is too cool the metal deposited will not “stick” properly, thus, the base plate is heated up manually by a torch. With the addition of these modifications, the team plans to develop a successful 3D metal print based on a simple CAD drawing.
-
-### Requirement
-
-* Must use a wire feed welder
-* Welder must have a control system
-* Must measure weld temperature
-* Must measure weld current
-* Must use both previous parameters to estimate current quality of weld
-* Must use “G code” as inputs
-* Must control when material is being deposited
-* Must have user interface
-* Should allow for welder thermal shutdown
-* Should measure wire speed from welder
-
