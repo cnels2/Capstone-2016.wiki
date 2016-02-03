@@ -1,6 +1,7 @@
 * [[Home]]
 * [[Project Proposal]]
 * [[Project Schedule]]
+* [[Project Design Specifications]]
 * [[System Design & Modeling]]
 * [[Testing]]
 * [[Bill of Materials]]
