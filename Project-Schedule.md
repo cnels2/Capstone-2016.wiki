@@ -1,3 +1,3 @@
 ### Schedule
 
-### Gannt Chart
+### Gantt Chart
