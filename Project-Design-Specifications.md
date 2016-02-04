@@ -3,11 +3,7 @@
 **Introduction**  
 **Constraints**  
 **Function**  
-**Components**  
-**Size**  
-**Manufacturability**  
+**Components**   
 **Materials**  
-**Aesthetics**  
 **Ergonomics**  
-**Cost**  
 **Safety**  
