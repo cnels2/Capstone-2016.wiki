@@ -7,4 +7,5 @@
 * [[Bill of Materials]]
 * [[Meeting Minutes]]
 * [[Weekly Status Reports]]
+* [[Pictures]]
 * [[Files]]
