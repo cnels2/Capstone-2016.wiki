@@ -1,3 +1,6 @@
+[01-22-16.pdf](https://github.com/cnels2/Capstone-2016/files/120088/01-22-16.pdf)
+
+
 ***
 
 ###WEEKLY STATUS REPORT  
