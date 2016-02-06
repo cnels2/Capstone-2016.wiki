@@ -2,7 +2,7 @@
 **Purpose of Meeting:** Begin Troubleshooting 3D Metal Printing Machine  
 **Meeting Date, Time & Location:** 01/15/2016, 3:30 PM - 7:00 PM, Aram's House  
 **Attendees:** Miguel, Christina, Dmitriy, Aram  
-**Minutes Prepared By:** Miguel (210 Minutes)  
+**Minutes Prepared By:** Miguel
 
 ### Agenda Items  
 **1. Machine** - Demonstration of machine depositing metal and current errors  
