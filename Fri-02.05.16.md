@@ -5,8 +5,8 @@
 **Minutes Prepared By:** Christina 
 
 ### Agenda Items
-**1. Dynamic Wire Feed Algorithm** - Integrate the dynamic wire feed algorithm into main code
-**1. Test Wire Feed** - Tested and compared actual wire feed vs. the predetermined setting wire feed
+**1. Dynamic Wire Feed Algorithm** - Integrate the dynamic wire feed algorithm into main code  
+**2. Test Wire Feed** - Tested and compared actual wire feed vs. the predetermined setting wire feed
 
 ### Action Items
 **1. Project Schedule/Gantt Chart**
