@@ -2,7 +2,7 @@
 **Purpose of Meeting:** Demonstration of 3D Metal Printing Machine  
 **Meeting Date, Time & Location:** 12/14/2015, 6:40 PM - 8:40 PM, Aram's House  
 **Attendees:** Miguel, Christina, Aram  
-**Minutes Prepared By:** Miguel (150 Minutes)  
+**Minutes Prepared By:** Miguel 
 
 ### Agenda Items
 **1. 3D Print Machine** - Demonstration of the machine and functionality  
