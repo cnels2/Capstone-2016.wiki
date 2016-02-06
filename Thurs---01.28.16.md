@@ -1,6 +1,6 @@
 ## Meeting Minutes  
 **Purpose of Meeting:** Begin to solve machine problems  
-**Meeting Date, Time & Location:** 1/28/2015, 4:00 PM, Aram's House  
+**Meeting Date, Time & Location:** 1/28/2016, 4:00 PM, Aram's House  
 **Attendees:** Miguel, Christina, Aram  
 **Minutes Prepared By:** Miguel 
 
