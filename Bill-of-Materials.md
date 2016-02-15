@@ -28,7 +28,8 @@ PWM Module | 1 | THC-AD | Mesa Electronics | $80 | To externally set CNC speed
 Controller PC | 1 | NPN | N/A | $80 | Computer used to control welder
 Relay Module | 1 | NPN | Capstone 2015 Team | ~$20 | -
 Current Sensor Module | 1 | NPN | Capstone 2015 Team | ~$5 | -
-Portable Handheld PC-Based USB Digital Storage Oscilloscope | 1 | DDS-120 | SainSmart | $66 | -
+Digital Oscilloscope | 1 | DS1054Z | Rigol | $399 | Used to measure current spikes more accurately
 
 
-**Total: ~$6,238**
+**Total: ~$6,571**  
+**Note:** The components used to build the CNC machine are rough estimates since the machine was built in 2006. All other costs are accurate.
