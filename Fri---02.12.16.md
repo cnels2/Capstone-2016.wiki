@@ -5,8 +5,8 @@
 **Minutes Prepared By:** Christina  
 
 ### Agenda Items
-**1. Dynamic Wire Feed Algorithm** - Redefined parameters for set wire feed function  
-**2. Extracting Data** - Determined method of data extraction, using C, for current sensor  
+**1. Dynamic Wire Feed Algorithm** - Redefined parameters for the set wire feed function  
+**2. Extracting Data** - Determined method for data extraction, using C, for current sensor  
 **3. GUI** - Installed GUI software (GLADE) and learned how to use program  
 
 ### Action Items
