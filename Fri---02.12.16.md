@@ -1,26 +1,26 @@
 ## Meeting Minutes  
-**Purpose of Meeting:** Continue working on previously assigned tasks 
+**Purpose of Meeting:** Continue working on previously assigned tasks  
 **Meeting Date, Time & Location:** 2/12/2016, 4:00 PM, Aram's House  
 **Attendees:** Miguel, Christina, Dmitriy, Aram  
-**Minutes Prepared By:** Christina 
+**Minutes Prepared By:** Christina  
 
 ### Agenda Items
-**1. Dynamic Wire Feed Algorithm** - Redefined parameters for set wire feed function 
-**2. Extracting Data** - Determined method of data extraction, using C, for current sensor
-**3. GUI** - Installed GUI software (GLADE) and learned how to use program
+**1. Dynamic Wire Feed Algorithm** - Redefined parameters for set wire feed function  
+**2. Extracting Data** - Determined method of data extraction, using C, for current sensor  
+**3. GUI** - Installed GUI software (GLADE) and learned how to use program  
 
 ### Action Items
 **1. GUI**
   * Responsible Person(s) - Christina  
-  * Notes - Create GUI template, read reference manual
+  * Notes - Create GUI template, read reference manual  
 
 **2. Set Wire Feed Function**  
-  * Responsible Person(s) - Miguel 
-  * Notes - Determine solutions to solve parameter problem
+  * Responsible Person(s) - Miguel  
+  * Notes - Determine solutions to solve parameter problem  
 
 **3. Extract Data**  
-  * Responsible Person(s) - Dmitriy
-  * Notes - Extract data from current sensor and analyze results
+  * Responsible Person(s) - Dmitriy  
+  * Notes - Extract data from current sensor and analyze results  
 
 ### Other Notes
 None
