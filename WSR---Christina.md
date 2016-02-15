@@ -1,4 +1,6 @@
 ###Weekly Status Reports
 
 [01-22-16.pdf](https://github.com/cnels2/Capstone-2016/files/120090/01-22-16.pdf)  
-[01-29-16.pdf](https://github.com/cnels2/Capstone-2016/files/120091/01-29-16.pdf)
+[01-29-16.pdf](https://github.com/cnels2/Capstone-2016/files/120091/01-29-16.pdf)  
+[02-05-16.pdf](https://github.com/cnels2/Capstone-2016/files/131458/02-05-16.pdf)  
+[02-12-16.pdf](https://github.com/cnels2/Capstone-2016/files/131457/02-12-16.pdf)
