@@ -1,7 +1,7 @@
 ### Meeting Schedule
 
 **Monday/Wednesday @ 10:00 AM** - Miguel, Dmitriy, Christina  
-**Thursday/Friday @ Whenever Convenient** - Miguel, Dmitriy, Christina, Aram
+**Friday @ Whenever Convenient** - Miguel, Dmitriy, Christina, Aram
 
 
 
