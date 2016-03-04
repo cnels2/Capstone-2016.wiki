@@ -1,24 +1,8 @@
-***
-
-###WEEKLY STATUS REPORT  
-
-**DATE: 1/22/16**  
-
-**What I did this week:**  
-* Read through last year’s capstone report and took notes in engineering logbook  
-* Created the Github repository  
-* Developed and presented PowerPoint of proposal to graduate students and advisor to obtain help with issues  
-* Completed weekly status report  
-* Met with team at Aram’s house  
- * Determined best times to meet  
- * Discussed issues that need to be resolved  
- * Will need to invest in an oscilloscope to track current spikes  
-
-**Any issues I encountered:**  
-* Determining area of code that needs to be fixed  
-
-**What I will be working on next:**  
-* Research GTK+ and begin getting familiar with building a GUI using this program  
-* Work on project design specifications and project timeline  
-
-**Notes:**
+[week 4 jan 25 to jan 31.pdf](https://github.com/cnels2/Capstone-2016/files/157971/week.4.jan.25.to.jan.31.pdf)  
+[week 5 feb 01 to feb 07.pdf](https://github.com/cnels2/Capstone-2016/files/157970/week.5.feb.01.to.feb.07.pdf)  
+[week 6 feb 08 to feb 14.pdf](https://github.com/cnels2/Capstone-2016/files/157973/week.6.feb.08.to.feb.14.pdf)  
+[week 7 feb 15 to feb 21.pdf](https://github.com/cnels2/Capstone-2016/files/157974/week.7.feb.15.to.feb.21.pdf)  
+[week 8 feb 22 to feb 28.pdf](https://github.com/cnels2/Capstone-2016/files/157972/week.8.feb.22.to.feb.28.pdf)  
+[week 1 jan 4 to jan 10.pdf](https://github.com/cnels2/Capstone-2016/files/157977/week.1.jan.4.to.jan.10.pdf)  
+[week 2 jan 11 to jan 17.pdf](https://github.com/cnels2/Capstone-2016/files/157976/week.2.jan.11.to.jan.17.pdf)  
+[week 3 jan 18 to jan 24.pdf](https://github.com/cnels2/Capstone-2016/files/157975/week.3.jan.18.to.jan.24.pdf)  
