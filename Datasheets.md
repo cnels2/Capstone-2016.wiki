@@ -1,1 +1,1 @@
-Enter stuff here
+* [Current Sensor][http://www.szlitus.com/upload/files/2011/11/a76df3c507fd4d46a99012c713560fea.pdf]
