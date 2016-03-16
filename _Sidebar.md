@@ -5,6 +5,7 @@
 * [[System Design & Modeling]]
 * [[Testing]]
 * [[Bill of Materials]]
+* [[Datasheets]]
 * [[Meeting Minutes]]
 * [[Weekly Status Reports]]
 * [[Pictures]]
