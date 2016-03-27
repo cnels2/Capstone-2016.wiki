@@ -34,5 +34,5 @@ Current Sensor | 1 | CSNR161 | Honeywell | $72 | Replaces first current sensor
 Voltage Regulator | 1 | NTE1936 | N/A | $6.50 | 12V voltage regulator to regulate power supply voltage to current sensor
 Capacitors | 2 | NTE NEV4700M25II | N/A | $3.00 | 4700 uF to reduce noise from power supply
 
-**Total: ~$6,656**  
+**Total: ~$6,726**  
 **Note:** The components used to build the CNC machine are rough estimates since the machine was built in 2006. All other costs are accurate.
