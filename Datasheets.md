@@ -1,3 +1,4 @@
+* [MIG 180 Wire Feed Welder](https://github.com/cnels2/Capstone-2016/files/207796/mig_180_owners_manual__safety_instructions-1.pdf)  
 * [Sensoray 826 Board](http://www.sensoray.com/downloads/man_826_hw_3.0.7.pdf)  
 * [Current Sensor](http://www.szlitus.com/upload/files/2011/11/a76df3c507fd4d46a99012c713560fea.pdf)
 * [Temperature Sensor](http://www.omega.com/temperature/pdf/OS550A.pdf)
