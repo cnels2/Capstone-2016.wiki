@@ -7,5 +7,3 @@
 * [[Bill of Materials]]
 * [[Datasheets]]
 * [[Weekly Status Reports]]
-* [[Pictures]]
-* [[Files]]
