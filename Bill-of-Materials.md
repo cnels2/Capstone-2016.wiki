@@ -13,8 +13,6 @@ Servo Interface Card | 1 | 7i33 | Mesa Electronics | $100 | Interface card for c
 Isolated I/O Card | 2 | 7i37 | Mesa Electronics | $100 | I/O card used for limit and home switches
 50 Pin Breakout Board | 3 | NPN | - | ~$10 | To connect analog and digital channels of the Sensoray
 26 Pin Breakout Board | 2 | NPN | - | ~$10 | To connect to the counter channels of the Sensoray
-Screw Terminals | - | NPN | Capstone 2015 Team | - | -
-26 Pin Connector | - | NPN | Capstone 2015 Team | - | -
 Incremental Encoder | 1 | S5-5000-250-IE-D-B | US Digital | $140 | Used for measuring the wire speed of the welder
 PCIe DAQ | 1 | 826 | Sensoray | $677 | PCI I/O Card with Digital and Analog I/O
 Temperature Sensor | 1 | OS55-4AM-V1 | Omega | $800 | Measures temperature of welding area
