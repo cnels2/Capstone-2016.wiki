@@ -1,3 +1,3 @@
 ### Schedule
 
-![ps](https://cloud.githubusercontent.com/assets/14946015/13133634/daf09184-d5b1-11e5-9a4f-3bbd495373c3.jpg)
+![picture1](https://cloud.githubusercontent.com/assets/14946015/15417925/d916a83e-1e0f-11e6-8336-c7b5aa18fe8f.jpg)
