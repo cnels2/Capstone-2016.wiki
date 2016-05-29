@@ -17,3 +17,5 @@
 [04-28-16.pdf](https://github.com/cnels2/Capstone-2016/files/273892/04-28-16.pdf)   
 [05-06-16.pdf](https://github.com/cnels2/Capstone-2016/files/258530/05-06-16.pdf)  
 [05-13-16.pdf](https://github.com/cnels2/Capstone-2016/files/264834/05-13-16.pdf)  
+[05-20-16.pdf](https://github.com/cnels2/Capstone-2016/files/288111/05-20-16.pdf)  
+[05-27-16.pdf](https://github.com/cnels2/Capstone-2016/files/288112/05-27-16.pdf)  
