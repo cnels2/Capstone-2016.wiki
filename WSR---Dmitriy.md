@@ -35,6 +35,5 @@
 [Leonchik.05_13_16.docx](https://github.com/cnels2/Capstone-2016/files/293647/Leonchik.05_13_16.docx)
 
 [Leonchik.05_20_16.docx](https://github.com/cnels2/Capstone-2016/files/293648/Leonchik.05_20_16.docx)
-
 [Leonchik.05_27_16.docx](https://github.com/cnels2/Capstone-2016/files/293649/Leonchik.05_27_16.docx)
 
