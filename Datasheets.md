@@ -8,3 +8,4 @@
 * [Fully Digital Stepping Driver](http://www.kelinginc.net/KL-5056D.pdf)  
 * [Hybrid Stepper Motor](http://www.kelinginc.net/KL23H2100-35-4B.pdf)  
 * [PWM Module](http://www.mesanet.com/pdf/analog/thcadman.pdf)  
+* [3D Metal Printer Wiring Diagram](https://github.com/cnels2/Capstone-2016/files/297710/3DMP_Wiring_Diagram.pdf)  
